@@ -36,4 +36,4 @@ Disallow: /
 User-agent: PerplexityBot
 Disallow: /
 
-Sitemap: https://art-website.matthewhannna.workers.dev/sitemap.xml
+Sitemap: https://matthewhanna.store/sitemap.xml
